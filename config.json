@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "docker",
+  "upstream": {
+    "repository": "winterjung/comment",
+    "synced_tag": "v1.1.0",
+    "synced_commit": "fda92dbcb5e7e79cccd55ecb107a8a3d7802a469",
+    "archived": false
+  }
+}
