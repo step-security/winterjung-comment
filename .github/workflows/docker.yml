@@ -33,7 +33,7 @@ jobs:
           fi
           echo "✅ Valid semver tag: $TAG"
       - name: Log in to GitHub Container Registry
-        uses: step-security/docker-login-action@6aa05fe688caf2c58e784663f01b3415ced503e8 # v3.7.0
+        uses: step-security/docker-login-action@94581410a0d6e47c133c0c114034185395bf0a32 # v4.8.0
         with:
           registry: ghcr.io
           username: ${{ github.actor }}
